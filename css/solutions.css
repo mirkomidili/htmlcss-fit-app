@@ -10,7 +10,7 @@
 
 .exercise-item:nth-child(2n+1) {
     border-left: 2px solid green;
-    background-color: lightgreen;
+    background-color: rgb(168, 232, 168);
 }
 
 input:focus,
@@ -25,4 +25,16 @@ select:focus {
     transform: translateY(-2px);
     background-color: blue;
     box-shadow: 0 4px 2px 0 blue;
+}
+
+.progress-fill::after {
+    content: "65%";
+    position: absolute;
+    color: white;
+    text-align: right;
+    margin: 0 auto;
+    font-size: 12px;
+    right: 8px;
+    top: 50%;
+    transform: translateY(-50%);
 }
