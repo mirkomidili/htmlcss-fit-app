@@ -1,0 +1,4 @@
+.stats-container:hover {
+    transform: translateY(5px);
+    box-shadow: 1px 0.5px 1px 0.5px;
+}
