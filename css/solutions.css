@@ -20,3 +20,9 @@ select:focus {
     box-shadow: 0 0 5px blue;
 
 }
+
+.save-btn:hover {
+    transform: translateY(-2px);
+    background-color: blue;
+    box-shadow: 0 4px 2px 0 blue;
+}
