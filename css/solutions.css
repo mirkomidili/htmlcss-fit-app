@@ -49,6 +49,11 @@ select:focus {
     color: blue;
 }
 
-.stats-grid:last-child {
-    background-color: purple;
+.stats-grid:nth-child(3) {
+    background: linear-gradient(violet, blue);
+}
+
+.stats-grid:nth-child(3) .stat-number,
+.stats-grid:nth-child(3) .stat.label {
+    color: white;
 }
