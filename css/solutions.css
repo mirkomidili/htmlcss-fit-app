@@ -12,3 +12,11 @@
     border-left: 2px solid green;
     background-color: lightgreen;
 }
+
+input:focus,
+select:focus {
+    outline: none;
+    border-color: blue;
+    box-shadow: 0 0 5px blue;
+
+}
