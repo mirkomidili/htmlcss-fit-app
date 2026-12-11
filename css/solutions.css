@@ -57,3 +57,7 @@ select:focus {
 .stats-grid:nth-child(3) .stat.label {
     color: white;
 }
+
+.exercise-item:nth-child(2n+1) .exercise-name::before {
+    content: "⚡";
+}
