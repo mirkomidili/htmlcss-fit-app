@@ -2,3 +2,13 @@
     transform: translateY(5px);
     box-shadow: 1px 0.5px 1px 0.5px;
 }
+
+.workout-plan:nth-of-type(2) {
+    border-left: 2px solid orange;
+    background-color: lightyellow;
+}
+
+.workout-plan:nth-of-type(odd) {
+    border-left: 2px solid green;
+    background-color: lightgreen;
+}
